@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ajith Suggala | Technical Support and Application Operations Engineer">
-<title>Ajith Suggala | Technical Support Engineer</title>
+<meta name="description" content="Ajith Suggala | Senior Application Support, Technical Operations, Client Management, Product Collaboration and Release Support">
+<title>Ajith Suggala | Senior Application Support & Technical Operations</title>
 <style>
 :root{--bg:#080b12;--panel:#101722;--panel2:#0d131d;--text:#edf3fb;--muted:#9aa9bb;--line:rgba(169,194,222,.15);--cyan:#69e2ff;--violet:#9b8cff;--green:#91f5c5}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 5%,rgba(92,81,180,.18),transparent 34%),radial-gradient(ellipse at 10% 38%,rgba(39,179,207,.10),transparent 32%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
@@ -76,11 +76,81 @@ section{padding:78px 0;border-top:1px solid var(--line)}.section-head{margin-bot
 }
 @media(max-width:420px){.hero-copy{padding-left:20px;padding-right:20px}.hero h1{font-size:38px}}
 
+
+/* Skills: curated groups first, secondary tools tucked away */
+.skill-overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.skill-group{position:relative;padding:23px 24px 22px 26px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,rgba(19,29,43,.78),rgba(11,17,27,.9));min-width:0}
+.skill-group:last-child{grid-column:1/-1}
+.skill-index{color:var(--cyan);font-size:11px;letter-spacing:.16em;font-weight:800;margin-bottom:13px}
+.skill-group h3{font-size:17px;margin:0 0 9px;color:var(--text)}
+.skill-group p{margin:0;color:var(--muted);font-size:14px;line-height:1.85}
+.additional-skills{margin-top:16px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.018);padding:0 20px}
+.additional-skills summary{list-style:none;cursor:pointer;padding:17px 0;color:var(--cyan);font-weight:650;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+.additional-skills summary::-webkit-details-marker{display:none}
+.additional-skills summary span{font-size:19px;transition:transform .2s}
+.additional-skills[open] summary span{transform:rotate(45deg)}
+.additional-skill-content{padding:0 0 16px;border-top:1px solid var(--line)}
+.additional-skill-content p{margin:13px 0 0;color:var(--muted);font-size:13px;line-height:1.7}
+.additional-skill-content strong{color:var(--text);font-weight:650}
+.skills-note{margin:13px 2px 0;color:var(--muted);font-size:12px}
+@media(max-width:700px){.skill-overview{grid-template-columns:1fr}.skill-group:last-child{grid-column:auto}.skill-group{padding:20px}.skill-group p{font-size:13px;line-height:1.8}}
+
 </style>
+
+<style id="reference-inspired-refresh">
+:root { --impact-blue:#4d86ff; }
+body { background-color:#050608; }
+body::before {
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:-1;
+  background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);
+  background-size:72px 72px;
+}
+.section-head h2 { text-transform:uppercase; letter-spacing:-.045em; font-weight:850; }
+.section-head .eyebrow { color:var(--impact-blue); letter-spacing:.28em; text-transform:uppercase; }
+#impact { padding-top:88px; padding-bottom:92px; }
+.impact-head { text-align:center; max-width:780px; margin:0 auto 42px; }
+.impact-head h2 { font-size:clamp(38px,7vw,68px); line-height:1.02; }
+.impact-head h2 span { color:var(--impact-blue); }
+.impact-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.impact-card { padding:30px; min-height:220px; border:1px solid rgba(255,255,255,.13); background:rgba(15,16,19,.88); border-radius:22px; }
+.impact-icon { color:var(--impact-blue); font-size:28px; margin-bottom:18px; }
+.impact-card strong { display:block; font-size:clamp(42px,6vw,58px); line-height:1; letter-spacing:-.05em; color:#fff; }
+.impact-card h3 { color:#b9d5ff; text-transform:uppercase; letter-spacing:.14em; font-size:14px; margin:14px 0 10px; }
+.impact-card p { color:var(--muted); margin:0; line-height:1.65; }
+.recognition { max-width:850px; margin:28px auto 0; padding:30px; border-color:rgba(77,134,255,.4); background:rgba(14,22,43,.8); border-radius:22px; }
+.recognition h3 { font-size:clamp(23px,4vw,32px); margin:10px 0; }
+.recognition p { color:var(--muted); margin:0; line-height:1.7; }
+@media(max-width:640px) {
+  .impact-grid { grid-template-columns:1fr; gap:14px; }
+  .impact-card { min-height:0; padding:25px; }
+  #impact { padding-top:64px; padding-bottom:68px; }
+  body::before { background-size:56px 56px; }
+}
+
+/* Skills: curated groups first, secondary tools tucked away */
+.skill-overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.skill-group{position:relative;padding:23px 24px 22px 26px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,rgba(19,29,43,.78),rgba(11,17,27,.9));min-width:0}
+.skill-group:last-child{grid-column:1/-1}
+.skill-index{color:var(--cyan);font-size:11px;letter-spacing:.16em;font-weight:800;margin-bottom:13px}
+.skill-group h3{font-size:17px;margin:0 0 9px;color:var(--text)}
+.skill-group p{margin:0;color:var(--muted);font-size:14px;line-height:1.85}
+.additional-skills{margin-top:16px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.018);padding:0 20px}
+.additional-skills summary{list-style:none;cursor:pointer;padding:17px 0;color:var(--cyan);font-weight:650;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+.additional-skills summary::-webkit-details-marker{display:none}
+.additional-skills summary span{font-size:19px;transition:transform .2s}
+.additional-skills[open] summary span{transform:rotate(45deg)}
+.additional-skill-content{padding:0 0 16px;border-top:1px solid var(--line)}
+.additional-skill-content p{margin:13px 0 0;color:var(--muted);font-size:13px;line-height:1.7}
+.additional-skill-content strong{color:var(--text);font-weight:650}
+.skills-note{margin:13px 2px 0;color:var(--muted);font-size:12px}
+@media(max-width:700px){.skill-overview{grid-template-columns:1fr}.skill-group:last-child{grid-column:auto}.skill-group{padding:20px}.skill-group p{font-size:13px;line-height:1.8}}
+
+</style>
+
 </head>
 <body>
 
-<header><nav class="wrap"><a class="brand" href="#top">AJITH<span>.</span></a><details class="mobile-nav"><summary aria-label="Open navigation">☰</summary><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#work">What I do</a><a href="#contact">Contact</a></div></details><div class="desktop-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#work">What I do</a><a href="#contact">Contact</a></div></nav></header>
+<header><nav class="wrap"><a class="brand" href="#top">AJITH<span>.</span></a><details class="mobile-nav"><summary aria-label="Open navigation">☰</summary><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#impact">Impact</a><a href="#work">What I do</a><a href="#contact">Contact</a></div></details><div class="desktop-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#impact">Impact</a><a href="#work">What I do</a><a href="#contact">Contact</a></div></nav></header>
 <main id="top">
 <div class="wrap hero">
   <div class="hero-copy">
@@ -94,42 +164,65 @@ section{padding:78px 0;border-top:1px solid var(--line)}.section-head{margin-bot
 <section id="about"><div class="wrap">
   <div class="section-head"><div class="eyebrow">A little about me</div><h2>Turning production problems into clear solutions.</h2></div>
   <div class="about-grid">
-    <div class="panel"><p>I'm a technical and application support professional with 7.5+ years of experience across enterprise application environments. My work spans L2/L3 troubleshooting, incident ownership, SQL-based investigation, API validation, monitoring, root cause analysis, and coordination with engineering and infrastructure teams. I enjoy understanding how systems behave, finding the actual cause behind an issue, and making sure the fix lasts.</p></div>
+    <div class="panel"><p>I'm an application and technical support professional with experience across enterprise SaaS and business applications. I work across L2/L3 production support, customer escalations, incident and problem management, SQL and API troubleshooting, release support, and coordination with Product, Engineering, and infrastructure teams. I focus on clear ownership, evidence-led investigation, and fixes that reduce repeat issues.</p></div>
     <div class="stats"><div class="stat"><strong>7.5+</strong><span>Years in technical support</span></div><div class="stat"><strong>L2 / L3</strong><span>Production support</span></div><div class="stat"><strong>RCA</strong><span>Problem investigation</span></div><div class="stat"><strong>API + SQL</strong><span>Hands-on troubleshooting</span></div></div>
   </div>
 </div></section>
 <section id="skills"><div class="wrap">
-  <div class="section-head"><div class="eyebrow">Toolbox</div><h2>Skills & technologies</h2><p>Tools and practices used across application support, production troubleshooting, and operational monitoring.</p></div>
-  <fieldset class="skill-controls" aria-label="Filter skills">
-    <input type="radio" name="skill-filter" id="filter-all" value="all" checked><label class="filter-btn" for="filter-all">All</label>
-    <input type="radio" name="skill-filter" id="filter-support" value="support"><label class="filter-btn" for="filter-support">Support</label>
-    <input type="radio" name="skill-filter" id="filter-tools" value="tools"><label class="filter-btn" for="filter-tools">Tools</label>
-    <input type="radio" name="skill-filter" id="filter-cloud" value="cloud"><label class="filter-btn" for="filter-cloud">Cloud & data</label>
-  </fieldset>
-  <div class="panel"><div class="skills" id="skillList">
-    <span class="chip" data-category="cloud">SQL</span><span class="chip" data-category="support">REST APIs</span><span class="chip" data-category="tools">Postman</span><span class="chip" data-category="tools">Python scripting</span><span class="chip" data-category="tools">Splunk</span><span class="chip" data-category="tools">Datadog</span><span class="chip" data-category="tools">Wavefront</span><span class="chip" data-category="tools">Grafana</span><span class="chip" data-category="tools">Kibana</span><span class="chip" data-category="cloud">AWS</span><span class="chip" data-category="cloud">Amazon S3</span><span class="chip" data-category="cloud">Tableau</span><span class="chip" data-category="cloud">Power BI</span><span class="chip" data-category="cloud">SSRS</span><span class="chip" data-category="tools">ServiceNow</span><span class="chip" data-category="tools">Jira</span><span class="chip" data-category="support">ITIL</span><span class="chip" data-category="support">Incident Management</span><span class="chip" data-category="support">Problem Management</span><span class="chip" data-category="support">Root Cause Analysis</span><span class="chip" data-category="support">UAT & Release Support</span>
-  </div></div>
+  <div class="section-head"><div class="eyebrow">Capabilities & toolbox</div><h2>What I work with.</h2><p>A focused view of the capabilities and technologies I use across application support, customer escalations, troubleshooting, and release operations.</p></div>
+
+  <div class="skill-overview">
+    <article class="skill-group"><div class="skill-index">01</div><h3>Support & service delivery</h3><p>L2/L3 Production Support · Incident & Problem Management · P1/P2 Escalations · RCA · SLA Management · Client Communication · Stakeholder Coordination</p></article>
+    <article class="skill-group"><div class="skill-index">02</div><h3>Monitoring & diagnostics</h3><p>Datadog · Splunk · Grafana · Kibana · OpenSearch · Dynatrace · Log Analysis · Performance Troubleshooting</p></article>
+    <article class="skill-group"><div class="skill-index">03</div><h3>Data, APIs & scripting</h3><p>SQL · PL/SQL · MySQL · MS SQL Server · PostgreSQL · MongoDB · Elasticsearch · Postman · Swagger · REST APIs · Python · Bash</p></article>
+    <article class="skill-group"><div class="skill-index">04</div><h3>Cloud, platforms & delivery</h3><p>AWS EC2 · CloudWatch · S3 · Azure · Linux/Unix · Windows Server · GitHub · GitLab · Bitbucket · Bamboo · Deployment & Release Support · UAT · Change Management</p></article>
+    <article class="skill-group"><div class="skill-index">05</div><h3>Product & business applications</h3><p>Product/Engineering Collaboration · Defect Prioritisation · Jira · ServiceNow · Salesforce · Freshdesk · Zendesk · Power BI · Tableau · SSRS · JustPerform EPM</p></article>
+  </div>
+
+  <details class="additional-skills">
+    <summary>View additional tools and technologies <span>＋</span></summary>
+    <div class="additional-skill-content">
+      <p><strong>Development & web:</strong> JavaScript, AngularJS, HTML, CSS, Bootstrap, Visual Studio, SonarQube</p>
+      <p><strong>Databases & utilities:</strong> Studio 3T, XML, JSON, Microsoft Excel, Microsoft 365</p>
+      <p><strong>Infrastructure & collaboration:</strong> Active Directory, TCP/IP, VPN, Browser DevTools, HubSpot</p>
+      <p><strong>Business applications:</strong> Financial Consolidation, ERP-integrated Planning</p>
+    </div>
+  </details>
+  <p class="skills-note">This is a practical overview, not a claim of equal depth across every technology. Specific tools vary by role and project.</p>
 </div></section>
 <section id="experience"><div class="wrap">
   <div class="section-head"><div class="eyebrow">Career journey</div><h2>Experience</h2><p>A progression from data and quality-focused work into enterprise application and production support.</p></div>
   <div class="panel timeline">
-    <details class="role" open><summary class="role-summary"><span class="role-date">May 2022 – Apr 2026</span><span><h3>Applications Engineer II · L2/L3 Support</h3><span class="company">Accurate Background</span></span><span class="expand-icon">＋</span></summary><div class="role-detail"><p class="role-context">Enterprise background-screening and verification SaaS platform.</p><ul><li>Owned L2/L3 application support for business-critical SaaS workflows, investigating production incidents and customer-impacting issues.</li><li>Used SQL, REST APIs, Postman, application logs, and monitoring platforms including Datadog, Splunk, and Kibana to isolate failures.</li><li>Worked with Engineering, Product, Infrastructure, and other resolver teams on escalations, root-cause analysis, and permanent fixes.</li><li>Supported deployments, UAT, release validation, runbooks, knowledge sharing, and operational improvements.</li><li>Recognised with Employee of the Year once and Employee of the Quarter twice.</li></ul></div></details>
-    <details class="role"><summary class="role-summary"><span class="role-date">Apr 2021 – Jan 2022</span><span><h3>Customer Success Engineer</h3><span class="company">Cognknit Semantics Pvt. Ltd.</span></span><span class="expand-icon">＋</span></summary><div class="role-detail"><p class="role-context">Enterprise AI and machine-learning software.</p><ul><li>Supported customers using AI/ML applications, investigating product and workflow issues.</li><li>Worked through application logs, API behaviour, and data-related checks to diagnose reported problems.</li><li>Coordinated with internal technical teams and customers to communicate progress and drive issues toward resolution.</li></ul></div></details>
-    <details class="role"><summary class="role-summary"><span class="role-date">Jul 2019 – Feb 2021</span><span><h3>Application Support Engineer</h3><span class="company">Navtech</span></span><span class="expand-icon">＋</span></summary><div class="role-detail"><ul><li>Provided application support and troubleshooting for business applications.</li><li>Investigated application behaviour using logs and technical diagnostics, including issues in web application workflows.</li><li>Handled support escalations and collaborated with development teams to resolve defects.</li></ul></div></details>
-    <details class="role"><summary class="role-summary"><span class="role-date">May 2018 – Jul 2019</span><span><h3>Data Analyst</h3><span class="company">ZEN3 Infosolution Private Limited</span></span><span class="expand-icon">＋</span></summary><div class="role-detail"><ul><li>Started career in data analysis and quality-focused work supporting search data and query-related evaluation.</li><li>Reviewed data and search results for accuracy, consistency, and quality against defined guidelines.</li><li>Built a foundation in analytical thinking, structured investigation, and attention to detail.</li></ul></div></details>
+    <details class="role" open><summary class="role-summary"><span class="role-date">May 2022 – Apr 2026</span><span><h3>Application Engineer II · L2/L3 Support</h3><span class="company">Accurate Background</span></span><span class="expand-icon">＋</span></summary><div class="role-detail"><p class="role-context">Enterprise background-screening and verification SaaS platform.</p><ul><li>Primary escalation point and subject matter expert for 3 mission-critical enterprise SaaS platforms; owned 100+ weekly tickets across application functionality, integrations, data pipelines, performance, access, roles, and permissions.</li><li>Diagnosed P1/P2 incidents across application, database, and integration layers using Datadog, Kibana, Splunk, SQL, and API payload analysis; reduced average MTTR by 25%.</li><li>Executed SQL and PL/SQL investigations across MS SQL Server and PostgreSQL; inspected XML/JSON payloads and used Python and Bash scripts for log-parsing automation.</li><li>Executed production deployments, hotfixes, and configuration changes under change controls, including pre-deployment readiness and post-deployment validation across environments.</li><li>Partnered with Product Management, Engineering, and SRE to prioritise defects and convert customer-reported problems into actionable engineering tickets with reproduction steps and impact assessments.</li><li>Authored blameless post-mortems, audit-ready RCA documentation, runbooks, SOPs, and alert playbooks; mentored 5 junior analysts and led knowledge-transfer sessions.</li><li>Maintained 98% uptime and 70%+ first-contact resolution; received Employee of the Year once and Employee of the Quarter twice.</li></ul></div></details>
+    <details class="role"><summary class="role-summary"><span class="role-date">Apr 2021 – Apr 2022</span><span><h3>Application Support Engineer · L2</h3><span class="company">Cognknit Semantics</span></span><span class="expand-icon">＋</span></summary><div class="role-detail"><p class="role-context">Enterprise AI and machine-learning software.</p><ul><li>Provided L2 support for an AI/ML SaaS platform across 10+ enterprise accounts, investigating inference failures, pipeline errors, and recurring defects using Kibana.</li><li>Acted as the primary escalation contact between enterprise clients and Engineering, owning complex cases through investigation and resolution while maintaining SLA compliance.</li><li>Troubleshot REST API integration failures by analysing request/response payloads, HTTP status codes, authentication flows, and application logs using Postman and Kibana.</li><li>Partnered with Engineering to validate fixes and standardise triage and RCA documentation to improve diagnostic consistency.</li><li>Supported internal finance and accounting users on JustPerform EPM, including ERP-integrated planning, budgeting, forecasting, reporting, and financial consolidation workflows.</li></ul></div></details>
+    <details class="role"><summary class="role-summary"><span class="role-date">Jul 2019 – Mar 2021</span><span><h3>Application Support Engineer</h3><span class="company">Navtech</span></span><span class="expand-icon">＋</span></summary><div class="role-detail"><ul><li>Managed 40–50+ weekly enterprise support interactions through tickets, phone, and email, improving SLA adherence by 15% through structured prioritisation and escalation practices.</li><li>Handled 8–10+ monthly L2/L3 escalations through issue reproduction, RCA, log analysis, and documented resolution.</li><li>Debugged and hotfixed AngularJS front-end production defects using JavaScript console diagnostics, DOM inspection, and staging reproduction.</li><li>Collaborated with development teams to validate fixes before release and refactored legacy modules to improve error handling and reduce recurring incidents.</li></ul></div></details>
+    <details class="role"><summary class="role-summary"><span class="role-date">May 2018 – Jun 2019</span><span><h3>Data Analyst / Quality Analyst</h3><span class="company">ZEN3 Infosolutions</span></span><span class="expand-icon">＋</span></summary><div class="role-detail"><ul><li>Analysed large-scale Microsoft Bing search datasets for query-prediction modelling across 5+ regional markets.</li><li>Promoted to Quality Analyst and Subject Matter Expert within 6 months.</li><li>Led QA reviews across 4 concurrent projects, maintaining 98%+ accuracy; coached 3 analysts and helped reduce team defect escape rate by 20%.</li></ul></div></details>
+  </div>
+</div></section>
+<section id="impact"><div class="wrap">
+  <div class="section-head impact-head"><div class="eyebrow">Outcomes & recognition</div><h2>Engineering <span>impact.</span></h2><p>Selected outcomes from production support, service operations, and team contribution.</p></div>
+  <div class="impact-grid">
+    <article class="panel impact-card"><div class="impact-icon">◎</div><strong>100+</strong><h3>Weekly support tickets</h3><p>Across three mission-critical enterprise SaaS platforms at Accurate Background.</p></article>
+    <article class="panel impact-card"><div class="impact-icon">⌁</div><strong>25%</strong><h3>Lower average MTTR</h3><p>Through structured incident investigation, monitoring, and cross-team resolution.</p></article>
+    <article class="panel impact-card"><div class="impact-icon">↗</div><strong>98%</strong><h3>Platform uptime</h3><p>Supported service reliability through proactive monitoring and incident ownership.</p></article>
+    <article class="panel impact-card"><div class="impact-icon">✓</div><strong>70%+</strong><h3>First-contact resolution</h3><p>Resolved customer issues efficiently through technical investigation and clear communication.</p></article>
+  </div>
+  <div class="recognition panel">
+    <div class="eyebrow">Recognition</div><h3>Consistent contribution, recognised.</h3>
+    <p>Received Employee of the Year once and Employee of the Quarter twice at Accurate Background.</p>
   </div>
 </div></section>
 <section id="work"><div class="wrap">
   <div class="section-head"><div class="eyebrow">How I contribute</div><h2>Support that goes beyond closing tickets.</h2><p>Core areas of work based on my application support experience.</p></div>
   <div class="cards">
-    <article class="panel project"><div class="num">01 / INVESTIGATE</div><h3>Production troubleshooting</h3><p>Trace application failures through logs, SQL checks, API responses, and monitoring signals to narrow down the root cause.</p><div class="tags"><span>SQL</span><span>Logs</span><span>Splunk</span></div><details class="project-details"><summary>View details <span>＋</span></summary><div class="project-more">Typical workflow: establish scope and impact, correlate timestamps across logs, validate data and API behaviour, then document evidence for the permanent fix.</div></details></article>
-    <article class="panel project"><div class="num">02 / RESTORE</div><h3>Incident ownership</h3><p>Prioritize incidents, communicate impact and progress, coordinate technical teams, and drive issues through resolution.</p><div class="tags"><span>Incident Mgmt</span><span>RCA</span><span>ITIL</span></div><details class="project-details"><summary>View details <span>＋</span></summary><div class="project-more">Keep stakeholders informed, maintain clear ownership, coordinate resolver teams, and capture actions that reduce repeat incidents.</div></details></article>
-    <article class="panel project"><div class="num">03 / IMPROVE</div><h3>Operational improvement</h3><p>Support releases and UAT, document repeatable fixes, identify recurring patterns, and help improve service stability.</p><div class="tags"><span>UAT</span><span>Monitoring</span><span>Automation mindset</span></div><details class="project-details"><summary>View details <span>＋</span></summary><div class="project-more">Look for recurring patterns, improve runbooks and handoffs, support controlled releases, and identify opportunities to reduce manual effort.</div></details></article>
+    <article class="panel project"><div class="num">01 / OWN</div><h3>Client & stakeholder management</h3><p>Own enterprise escalations, communicate impact and progress, manage expectations, and coordinate resolver teams through closure.</p><div class="tags"><span>Enterprise Clients</span><span>SLA</span><span>Escalations</span></div><details class="project-details"><summary>View details <span>＋</span></summary><div class="project-more">Translate customer-reported issues into clear technical context, reproduction steps, impact assessments, and prioritised engineering tickets.</div></details></article>
+    <article class="panel project"><div class="num">02 / DELIVER</div><h3>Product & engineering collaboration</h3><p>Work with Product, Engineering, and SRE to prioritise defects, validate fixes, support UAT, and improve product reliability.</p><div class="tags"><span>Product Collaboration</span><span>Defect Lifecycle</span><span>UAT</span></div><details class="project-details"><summary>View details <span>＋</span></summary><div class="project-more">Bridge customer impact and technical investigation so teams can make informed decisions on defect severity, priority, and resolution.</div></details></article>
+    <article class="panel project"><div class="num">03 / RELEASE</div><h3>Deployment & production readiness</h3><p>Support controlled production deployments, hotfixes, configuration changes, and pre/post-deployment checks across environments.</p><div class="tags"><span>Release Support</span><span>Change Management</span><span>Validation</span></div><details class="project-details"><summary>View details <span>＋</span></summary><div class="project-more">Validate readiness before release, monitor application behaviour after deployment, confirm critical workflows, and escalate regressions with evidence.</div></details></article>
   </div>
 </div></section>
 <section id="contact"><div class="wrap">
-  <div class="panel contact-box"><div><div class="eyebrow">Have a role or a problem to solve?</div><h2 style="margin:7px 0 0;font-size:32px">Let's talk.</h2><p>I'm open to conversations around Technical Support, Application Support, and Production Operations roles.</p></div>
-  <div class="contact-links"><a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noreferrer">LinkedIn</a><a class="btn" href="https://github.com/YOUR-GITHUB" target="_blank" rel="noreferrer">GitHub</a></div></div>
+  <div class="panel contact-box"><div><div class="eyebrow">Have a role or a problem to solve?</div><h2 style="margin:7px 0 0;font-size:32px">Let's talk.</h2><p>I'm open to opportunities across Application Support, Technical Operations, Production Support, and customer-facing engineering.</p></div>
+  <div class="contact-links"><a class="btn primary" href="mailto:ajithsuggala3@gmail.com">Email me</a><a class="btn" href="https://linkedin.com/in/sai-ajith" target="_blank" rel="noreferrer">LinkedIn</a><a class="btn" href="https://github.com/ajith-suggala" target="_blank" rel="noreferrer">GitHub</a></div></div>
 </div></section>
 </main>
 <footer class="wrap"><span>© <span id="year"></span> Ajith Suggala</span><span>Built with curiosity and a troubleshooting mindset.</span></footer>
@@ -138,9 +231,6 @@ section{padding:78px 0;border-top:1px solid var(--line)}.section-head{margin-bot
 
 <script>
 (function(){
-  const filters=document.querySelectorAll('input[name="skill-filter"]');
-  const chips=document.querySelectorAll('#skillList .chip');
-  filters.forEach(input=>input.addEventListener('change',()=>{chips.forEach(chip=>{chip.hidden=input.value!=='all' && chip.dataset.category!==input.value;});}));
   document.querySelectorAll('.project-details').forEach(d=>{const summary=d.querySelector('summary');const more=d.querySelector('.project-more');if(summary&&more){summary.addEventListener('click',()=>{requestAnimationFrame(()=>{summary.setAttribute('aria-expanded',String(d.open));});});}});
   const year=document.getElementById('year');if(year)year.textContent=new Date().getFullYear();
   const roles=['application support','production troubleshooting','incident management','SQL and API investigation'];let i=0;const target=document.getElementById('typedRole');if(target){setInterval(()=>{target.classList.add('fade-out');setTimeout(()=>{i=(i+1)%roles.length;target.textContent=roles[i];target.classList.remove('fade-out');},220);},2600);}
